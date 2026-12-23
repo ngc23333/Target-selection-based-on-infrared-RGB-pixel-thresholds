@@ -1,0 +1,48 @@
+{
+  "config": {
+    "low": 120,
+    "high": 180,
+    "min_area": 4,
+    "min_strong": 2,
+    "close_size": 0,
+    "select": "all"
+  },
+  "opencv_version": "5.0.0",
+  "coordinates": "zero-based, inclusive xyxy, 640x640 letterboxed frame",
+  "timing_note": "Current host, Python detector only; NOT an RK3588 benchmark",
+  "images": [
+    {
+      "file": "168.bmp",
+      "transform": {
+        "source_width": 256,
+        "source_height": 256,
+        "resized_width": 640,
+        "resized_height": 640,
+        "offset_x": 0,
+        "offset_y": 0
+      },
+      "peak_640": 255,
+      "regions": [
+        {
+          "label": 566,
+          "bbox_xyxy": [
+            356,
+            278,
+            420,
+            339
+          ],
+          "area": 2075,
+          "strong_count": 1230,
+          "peak": 255,
+          "sum_gray": 410951,
+          "source_bbox_approx_xyxy": [
+            142,
+            111,
+            168,
+            135
+          ]
+        }
+      ]
+    }
+  ]
+}

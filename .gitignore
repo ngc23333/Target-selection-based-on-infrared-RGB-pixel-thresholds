@@ -1,0 +1,42 @@
+# Python caches and local virtual environments.
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+/.venv/
+/venv/
+/env/
+
+# Local CMake build directories and generated configuration files.
+/build/
+/build-*/
+/cmake-build-*/
+/cpp/build/
+/cpp/build-*/
+/cpp/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+DartConfiguration.tcl
+build.ninja
+.ninja_deps
+.ninja_log
+compile_commands.json
+/Testing/
+/cpp/Testing/
+
+# Editor backups and temporary files.
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Regenerable detector outputs only. Keep HTML demos and input images.
+/results-hq/
+
